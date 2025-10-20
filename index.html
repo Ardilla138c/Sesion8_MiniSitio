@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Mini Sitio Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Mi Mini Sitio Web</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="seccion">
+            <h2>Bienvenido</h2>
+            <p>Este es un sitio creado con HTML, CSS y JavaScript integrados.</p>
+            <button id="botonTema">Cambiar tema</button>
+        </section>
+
+        <section id="servicios" class="seccion">
+            <h2>Servicios</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Desarrollo Web</h3>
+                    <p>Páginas modernas y adaptables.</p>
+                </div>
+                <div class="card">
+                    <h3>Apps Móviles</h3>
+                    <p>Aplicaciones multiplataforma.</p>
+                </div>
+                <div class="card">
+                    <h3>Servicios en la Nube</h3>
+                    <p>Soluciones seguras y escalables.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion">
+            <h2>Formulario de Registro</h2>
+            <form id="formRegistro" novalidate>
+                <input type="text" id="nombre" placeholder="Nombre completo">
+                <p class="error" id="errorNombre"></p>
+
+                <input type="email" id="correo" placeholder="Correo electrónico">
+                <p class="error" id="errorCorreo"></p>
+
+                <input type="number" id="edad" placeholder="Edad">
+                <p class="error" id="errorEdad"></p>
+
+                <input type="password" id="password" placeholder="Contraseña">
+                <p class="error" id="errorPassword"></p>
+
+                <button type="submit">Registrar</button>
+                <p id="resultado"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Proyecto Diseño Web II</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
